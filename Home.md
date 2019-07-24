@@ -3,12 +3,14 @@ Vorerfassung von Bewegungsdaten für das DATEV Lohnprogramm Lodas. Getestet mit 
 
 #Anwendung#
  
-die Vollversion V0.2b ist für Steuerberater und Mandanten nutzbar. 
+die Vollversion V0.3a ist für Steuerberater und Mandanten nutzbar. 
 Nach dem Programmstart ist einmalig die Konfiguration anzulegen. Es werden die Beraternummer und Mandantennummern abgefragt. Danach können 5 feste Lohnarten für Stunden und 5 feste Lohnarten für Beträge hinterlegt werden. 
 Die Anlage aller 10 Lohnarten wird empfohlen.
 Die Grundeinrichtung ist erledigt.
 Ab jetzt kann jeden Monat das Tool gestartet werden, der Abrechnungsmonat wird gewählt und dann können Stunden und Beträge gebucht werden pro Mitarbeiter.
-Nach Abschluss der Erfassung - aber spätestens vor der Lohnabrechnung - wird eine Konvertierungslauf gestartet. Die erzeugte Datei kann in Lodas importiert werden. 
+*NEU Für neue Arbeitnehmer ist ein Personalfragebogen vorhanden, in diesem werden viele Felder für die Lohnabrechnung erfasst. 
+Nach Abschluss der Erfassung - aber spätestens vor der Lohnabrechnung - kann ein Protokoll erstellt werden - danach wird ein  Konvertierungslauf gestartet. 
+Die erzeugte Datei kann in Lodas importiert werden. 
 
 FAQ:
  
@@ -21,5 +23,6 @@ ja, es kann mehrfach die Erfassung verwendet werden. Es ist auch nicht notwendig
 
 ## F: sehe ich meine erfassten Daten? ##
 es kann die Datei abrechnungsdaten.txt im Ordner /daten mit jedem Textprogramm geöffnet werden.
+es gibt eine Protokoll Ausgabe, eine pdf Datei zeigt den Inhalt der Datei abrechnungsdaten.txt
 
-## Erweiterungen auf Kundenwunsch sind ausdrücklich möglich! ##
+## Anpassungen / Erweiterungen auf Kundenwunsch sind ausdrücklich möglich! ##
